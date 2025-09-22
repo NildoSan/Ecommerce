@@ -1,0 +1,42 @@
+:root{
+  --laranja: #f9a26c;
+  --fundo: #fff8f5;
+  --texto:#333;
+  --verde:#4caf50;
+  --vermelho:#e74c3c;
+  --azul: #3498db;
+  --amarelo: #f39c12;
+
+}
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: var(--fundo);
+  line-height: 1.5;
+}
+.container{
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/*   Header  */
+header{
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  
+}
+.logo{font-size:1.4rem; font-weight:bold; color: var(--laranja);}
+.menu{ display: flex; gap: 20px;}
+.menu a { text-decoration: nome; color: var(--text); font-size: 0.95rem; }
+.menu a:hover{color: var(--laranja);}
+.icones {display: flex; gap:15px; font-size:1.2rem;}
